@@ -1,7 +1,7 @@
 # ROADMAP
 
 ## CORS
- - [ ] Implement a development CORS proxy to allow JSONP exchange of information
+ - [x] Implement a development CORS proxy to allow JSONP exchange of information
  - [ ] Make development CORS proxy caching
  - [ ] Make development CORS restrict to toastmasters.org domain
 
