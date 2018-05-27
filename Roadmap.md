@@ -7,11 +7,11 @@
 ## CORS
  - [x] Implement a development CORS proxy to allow JSONP exchange of information
  - [x] Move CORS hosting over to http://code.pachogrande.com/leotools/
- - [ ] Make development CORS proxy caching
+ - [x] Make development CORS proxy caching
  - [ ] Make development CORS restrict to toastmasters.org domain
 
 ## URL
- - [ ] Identify URL syntax for CSV download of district DCP information
+ - [x] Identify URL syntax for CSV download of district DCP information
 
 ## WORKING CODE
- - [ ] Create snippet to pull current district DCP down as a jQuery object
+ - [x] Create snippet to pull current district DCP down as a jQuery object
